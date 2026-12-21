@@ -2,7 +2,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Your%20Name&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=35"/>
 
 <!-- Intro -->
-<h2 align="center">Hi 👋, I'm Your Name</h2>
+<h2 align="center">Hi 👋, I'm Chamith</h2>
 <p align="center">Full Stack Developer | IT Undergraduate</p>
 
 <!-- About Me -->
